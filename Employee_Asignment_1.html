@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Employee Payroll System</title>
+</head>
+<body></body>
+<h1>Employee Payroll System</h1>
+
+<button onclick="showDetails()">Show Employee Details</button>
+
+<p id="output"></p>
+
+<script>
+function showDetails() {
+    let name = "Keerthi";
+    let basic = 30000;
+    let allowances = [2000, 1500, 1000];
+
+    let total = basic + allowances.reduce((a, b) => a + b, 0);
+
+    document.getElementById("output").innerHTML =
+        "Name: " + name + "<br><br>" +
+        "Basic Salary: " + basic + "<br><br>" +
+        "Allowances: " + allowances.join(", ") + "<br><br>" +
+        "Total Salary: " + total;
+}
+</script>
+
+</body>
+</html>
